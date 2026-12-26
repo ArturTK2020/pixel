@@ -1,0 +1,27 @@
+body {
+    font-family: sans-serif;
+}
+
+.link-header {
+    text-decoration: none;
+    font-size: 20px;
+    margin-left: 20px;
+    margin-top: 20px;
+    background-color: black;
+    color: white;
+    padding: 5px 15px;
+    border-radius: 10px;
+}
+
+.link-header:hover {
+    transition: 0.3s ease;
+    transform: scale(1.1);
+}
+
+.link-text {
+    text-decoration: none;
+    background-color: black;
+    color: white;
+    padding: 5px;
+    border-radius: 10px;
+}
